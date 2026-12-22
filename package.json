@@ -1,0 +1,17 @@
+{
+  "name": "ores-entity",
+  "author": "Ores Tech",
+  "description": "Extract organization metadata from HTML. Treat extracted identities as unverified.",
+  "private": true,
+  "version": "0.10.0",
+  "type": "module",
+  "exports": "./entity/index.mjs",
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "linkedom": "^0.18.15",
+    "ipaddr.js": "^2.5.0",
+    "turndown": "^7.2.5"
+  }
+}
